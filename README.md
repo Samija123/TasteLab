@@ -1,5 +1,7 @@
 # TasteLab
 
+**Live demo:** https://tastelab-samija.netlify.app
+
 TasteLab is a nutrition and wellness web app: browse healthy recipes by category, keep a grocery list, and track daily health goals in one place.
 
 ## What it does
