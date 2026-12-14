@@ -1,7 +1,7 @@
 # TasteLab
 
 TasteLab is a nutrition and wellness web app: browse healthy recipes by category, keep a grocery list, and track daily health goals in one place.
-
+A
 > **Status: frontend prototype.** Everything runs in the browser. There is no server and no database yet: recipes, the grocery list, goals and the logged-in user are sample data kept in `localStorage`. Login accepts any email and password and creates a demo user.
 
 ![Wellness tracker](docs/screenshots/wellness.png)
@@ -88,3 +88,28 @@ These were in the original project plan and are **not built yet**:
 - Grocery list generated automatically from chosen recipes
 - Ingredient substitution suggestions
 - Goal progress charts based on real tracked data
+
+Demo
+![alt text](image.png)
+
+Homepage
+![](image-1.png)
+![alt text](image-2.png)
+![alt text](image-3.png)
+
+Pecipes Page
+![alt text](image-4.png)
+![alt text](image-5.png)
+![alt text](image-6.png)
+
+Categories
+![alt text](image-7.png)
+
+Grocery lists
+![alt text](image-8.png)
+
+Wellness
+![alt text](image-9.png)
+
+Profile
+![alt text](image-10.png)
